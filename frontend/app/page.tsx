@@ -11,6 +11,7 @@ import Team from "@/components/sections/Team";
 import FAQ from "@/components/sections/FAQ";
 import Testimonials from "@/components/sections/Testimonials";
 import Blog from "@/components/sections/Blog";
+import QuickContact from "@/components/sections/QuickContact";
 
 export default function Page() {
   return (
@@ -29,6 +30,7 @@ export default function Page() {
           <FAQ />
           <Testimonials />
           <Blog />
+          <QuickContact />
         </main>
 
         <Footer />
